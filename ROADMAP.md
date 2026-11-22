@@ -143,9 +143,9 @@ Phases are ordered by dependency, not by appetite — each builds on the last. E
 
 **Done when:** A tagged 1.0 build installs from flarepoint.nl with a checksum and a SmartScreen explanation, auto-updates from there, passes CI with tests on the zone math, monitor rematch and web-login runner, stores login secrets encrypted, and exports and imports a preset with a monitor remap preview.
 
-- [ ] Unit tests and CI for the zone-bounds math, `rematchMonitor` and `migratePresets`, and the web-login step runner. Typecheck on every push.
-- [ ] Encrypt web-login values at rest with `safeStorage`. Migrate existing presets on first run.
-- [ ] Preset export and import with monitor remap preview, plus duplicate and rename.
+- [x] Unit tests and CI for the zone-bounds math, `rematchMonitor` and `migratePresets`, and the web-login step runner. Typecheck on every push.
+- [x] Encrypt web-login values at rest with `safeStorage`. Migrate existing presets on first run.
+- [x] Preset export and import with monitor remap preview, plus duplicate and rename.
 - [ ] Move downloads and the update feed to flarepoint.nl. One bridge release on GitHub whose updater points at the new feed, then 60 days, then the repository goes private. Versions from 1.0 onward are proprietary.
 - [ ] Published checksums beside each download and a short, honest SmartScreen page the installer links to. Builds stay unsigned for now.
 - [ ] Targeted cleanup of the early code with the tests as a safety net. Not a rewrite.
