@@ -31,7 +31,7 @@ If you want to snap your code editor next to a browser as you work, use FancyZon
 
 Phases 0 to 4 are complete. The wall comes up fast and pixel-exact through a native Win32 layer, monitors are keyed by stable hardware ids, record and replay runs on native input, URL zones log themselves in through DOM-driven steps, stubborn apps are handled by data-driven App Profiles, releases build on tag with an auto-updater, and presets apply from a global hotkey or the command line. MonCOM runs real walls on a job site every morning.
 
-What is missing is trust and a product around it. There are no tests, login secrets sit in plain text, downloads still depend on GitHub, and there is no way to pay for the features a site needs. Phase 5 closes the first gap and ships 1.0. Phases 6 to 9 build the Pro tier.
+What is missing is a finished 1.0 and a product around it. Tests and CI, encrypted login secrets and preset export and import are in place. Downloads still come from GitHub until the bridge release moves them to flarepoint.nl, and there is no way to pay for the features a site needs. Phase 5 finishes the trust work and ships 1.0. Phases 6 to 9 build the Pro tier.
 
 ---
 
